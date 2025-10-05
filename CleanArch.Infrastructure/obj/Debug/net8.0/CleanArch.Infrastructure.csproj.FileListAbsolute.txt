@@ -1,0 +1,17 @@
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\bin\Debug\net8.0\CleanArch.Infrastructure.deps.json
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\bin\Debug\net8.0\CleanArch.Infrastructure.runtimeconfig.json
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\bin\Debug\net8.0\CleanArch.Infrastructure.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\bin\Debug\net8.0\CleanArch.Infrastructure.pdb
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\bin\Debug\net8.0\CleanArch.Domain.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\bin\Debug\net8.0\CleanArch.Domain.pdb
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.csproj.AssemblyReference.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.AssemblyInfoInputs.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.AssemblyInfo.cs
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArc.9B8778E9.Up2Date
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\refint\CleanArch.Infrastructure.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.pdb
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\CleanArch.Infrastructure.genruntimeconfig.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Infrastructure\obj\Debug\net8.0\ref\CleanArch.Infrastructure.dll

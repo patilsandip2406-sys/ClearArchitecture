@@ -1,0 +1,12 @@
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\bin\Debug\net8.0\CleanArch.Domain.deps.json
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\bin\Debug\net8.0\CleanArch.Domain.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\bin\Debug\net8.0\CleanArch.Domain.pdb
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.csproj.AssemblyReference.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.AssemblyInfoInputs.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.AssemblyInfo.cs
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.csproj.CoreCompileInputs.cache
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\refint\CleanArch.Domain.dll
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\CleanArch.Domain.pdb
+E:\Study\DotNet\Projects\CleanArchDemo\CleanArch.Domain\obj\Debug\net8.0\ref\CleanArch.Domain.dll
