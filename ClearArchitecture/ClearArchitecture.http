@@ -1,0 +1,6 @@
+@ClearArchitecture_HostAddress = http://localhost:5238
+
+GET {{ClearArchitecture_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
